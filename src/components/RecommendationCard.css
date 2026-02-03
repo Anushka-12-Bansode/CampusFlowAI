@@ -1,0 +1,72 @@
+.recommendation-card {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    height: 100%;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.card-header h3 {
+    color: var(--secondary-color);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.badge {
+    background: var(--success-color);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.recommendation-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.alert.high {
+    background: #fdf2f2;
+    border-left: 4px solid #e74c3c;
+}
+
+.alert.info {
+    background: #f0f7ff;
+    border-left: 4px solid #3498db;
+}
+
+.alert.success {
+    background: #f0fdf4;
+    border-left: 4px solid #2ecc71;
+}
+
+.alert-icon {
+    font-size: 1.1rem;
+    margin-top: 1px;
+}
+
+.alert-content strong {
+    color: var(--secondary-color);
+    font-weight: 600;
+}

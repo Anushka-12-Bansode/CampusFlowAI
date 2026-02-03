@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFlow Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="light-theme">
+
+  <div class="dashboard-container">
+    <nav class="sidebar">
+      <div class="sidebar-brand">
+        <h2>CampusFlow</h2>
+      </div>
+      <ul>
+        <li id="nav-dash" class="active" onclick="showPage('dashboard')"><span>📊</span> Dashboard</li>
+        <li id="nav-zone" onclick="toggleSubmenu()"><span>📍</span> Zone Analysis ▾</li>
+        <div id="submenu" class="submenu hidden">
+          <li id="nav-lib" onclick="showPage('library')">└ 📚 Library</li>
+          <li id="nav-caf" onclick="showPage('cafeteria')">└ 🍴 Cafeteria</li>
+        </div>
+        <li onclick="logout()"><span>🚪</span> Logout</li>
+      </ul>
+      <div class="theme-toggle">
+        <button onclick="toggleTheme()" id="theme-btn">🌙 Dark Mode</button>
+        <div style="margin-top: 10px; font-size: 0.8rem; color: #2ecc71; text-align: center;">
+          ● System Online
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <section id="page-dashboard" class="page">
+        <header>
+          <h1>Welcome to CampusFlow</h1>
+        </header>
+        <div class="welcome-card">
+          <p>Select a zone from the sidebar to view predictive analytics.</p>
+        </div>
+      </section>
+
+      <section id="page-library" class="page hidden">
+        <header>
+          <h1>Library Analysis <span class="pulse"></span></h1>
+          <!-- <p>Real-time floor occupancy & study-zone demand</p> -->
+        </header>
+
+        <div class="kpi-grid">
+          <div class="card">
+            <h3>Predicted Occupancy</h3>
+            <p class="stat" id="lib-occupancy">--%</p>
+            <span class="trend" id="lib-trend">Loading...</span>
+          </div>
+          <div class="card">
+            <h3>Quiet Zone Status</h3>
+            <p class="stat" id="lib-status">--</p>
+            <span class="trend" id="lib-status-trend">Loading...</span>
+          </div>
+          <div class="card">
+            <h3>Peak Hour</h3>
+            <p class="stat" id="lib-peak">--</p>
+            <span class="trend" id="lib-peak-trend">Expected Today</span>
+          </div>
+          <div class="card">
+            <h3>Best Time</h3>
+            <p class="stat" id="lib-best">--</p>
+            <span class="trend" id="lib-best-trend">Lowest Traffic</span>
+          </div>
+        </div>
+
+        <div class="charts-container">
+          <div class="chart-card">
+            <h3>Today's Hourly Demand</h3>
+            <div class="chart-wrapper"><canvas id="libHourlyChart"></canvas></div>
+          </div>
+          <div class="chart-card">
+            <h3>Weekly Library Traffic</h3>
+            <div class="chart-wrapper"><canvas id="libChart"></canvas></div>
+          </div>
+          <div class="recommendation-card">
+            <h3>AI Recommendation</h3>
+            <div class="alert info" id="lib-recommendation">💡 Loading recommendations...</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-cafeteria" class="page hidden">
+        <header>
+          <h1>Cafeteria Analysis <span class="pulse"></span></h1>
+          <!-- <p>Meal-time flow & seating availability</p> -->
+        </header>
+
+        <div class="kpi-grid">
+          <div class="card">
+            <h3>Current Wait Time</h3>
+            <p class="stat" id="caf-wait">-- min</p>
+            <span class="trend" id="caf-trend">Loading...</span>
+          </div>
+          <div class="card">
+            <h3>Seating Capacity</h3>
+            <p class="stat" id="caf-seating">--%</p>
+            <span class="trend" id="caf-seating-trend">Loading...</span>
+          </div>
+          <div class="card">
+            <h3>Peak Hour</h3>
+            <p class="stat" id="caf-peak">--</p>
+            <span class="trend" id="caf-peak-trend">Expected Today</span>
+          </div>
+          <div class="card">
+            <h3>Best Time</h3>
+            <p class="stat" id="caf-best">--</p>
+            <span class="trend" id="caf-best-trend">Lowest Traffic</span>
+          </div>
+        </div>
+
+        <div class="charts-container">
+          <div class="chart-card">
+            <h3>Today's Hourly Trend</h3>
+            <div class="chart-wrapper"><canvas id="cafHourlyChart"></canvas></div>
+          </div>
+          <div class="chart-card">
+            <h3>Wait Time Trend (Weekly)</h3>
+            <div class="chart-wrapper"><canvas id="cafChart"></canvas></div>
+          </div>
+          <!-- <div class="table-card">
+            <h3>Rush Hour Forecast</h3>
+            <table class="rush-table">
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Status</th>
+                  <th>Wait</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>11:00 AM</td>
+                  <td><span class="tag calm">Calm</span></td>
+                  <td>2m</td>
+                </tr>
+                <tr>
+                  <td>12:30 PM</td>
+                  <td><span class="tag busy">Peak</span></td>
+                  <td>22m</td>
+                </tr>
+                <tr>
+                  <td>02:00 PM</td>
+                  <td><span class="tag moderate">Moderate</span></td>
+                  <td>8m</td>
+                </tr>
+                <tr>
+                  <td>05:30 PM</td>
+                  <td><span class="tag busy">Peak</span></td>
+                  <td>18m</td>
+                </tr>
+              </tbody>
+            </table>
+          </div> -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="chat-logo" onclick="toggleChat()"><span>💬</span></div>
+  <div id="chat-container" class="hidden">
+    <div class="chat-header"><span>Campus Assistant</span><button onclick="toggleChat()">×</button></div>
+    <div id="chat-window">
+      <p class="bot-msg">Ask me about Library or Cafeteria wait times!</p>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chat-input" placeholder="Type here...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

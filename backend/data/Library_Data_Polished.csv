@@ -1,0 +1,1201 @@
+Date,Day_of_Week,Weather,Festive_Day,Occupancy,Hour
+01-01-2025 00:00,Wednesday,Cloudy,None,55,0
+01-01-2025 01:00,Wednesday,Rainy,None,44,1
+01-01-2025 02:00,Wednesday,Sunny,Cultural Fest,81,2
+01-01-2025 03:00,Wednesday,Snowy,None,33,3
+01-01-2025 04:00,Wednesday,Cloudy,Cultural Fest,71,4
+01-01-2025 05:00,Wednesday,Sunny,Holiday,52,5
+01-01-2025 06:00,Wednesday,Sunny,None,28,6
+01-01-2025 07:00,Wednesday,Sunny,None,47,7
+01-01-2025 08:00,Wednesday,Sunny,Cultural Fest,73,8
+01-01-2025 09:00,Wednesday,Cloudy,None,49,9
+01-01-2025 10:00,Wednesday,Rainy,Holiday,57,10
+01-01-2025 11:00,Wednesday,Rainy,Holiday,90,11
+01-01-2025 12:00,Wednesday,Rainy,None,69,12
+01-01-2025 13:00,Wednesday,Snowy,None,19,13
+01-01-2025 14:00,Wednesday,Cloudy,Holiday,57,14
+01-01-2025 15:00,Wednesday,Sunny,Holiday,48,15
+01-01-2025 16:00,Wednesday,Rainy,Holiday,92,16
+01-01-2025 17:00,Wednesday,Rainy,Holiday,65,17
+01-01-2025 18:00,Wednesday,Cloudy,None,12,18
+01-01-2025 19:00,Wednesday,Snowy,None,45,19
+01-01-2025 20:00,Wednesday,Snowy,None,26,20
+01-01-2025 21:00,Wednesday,Sunny,None,40,21
+01-01-2025 22:00,Wednesday,Snowy,None,45,22
+01-01-2025 23:00,Wednesday,Rainy,None,31,23
+02-01-2025 00:00,Thursday,Snowy,Exam Week,75,0
+02-01-2025 01:00,Thursday,Snowy,None,18,1
+02-01-2025 02:00,Thursday,Cloudy,None,13,2
+02-01-2025 03:00,Thursday,Sunny,Cultural Fest,85,3
+02-01-2025 04:00,Thursday,Snowy,Cultural Fest,42,4
+02-01-2025 05:00,Thursday,Snowy,Exam Week,71,5
+02-01-2025 06:00,Thursday,Cloudy,Cultural Fest,57,6
+02-01-2025 07:00,Thursday,Snowy,None,20,7
+02-01-2025 08:00,Thursday,Cloudy,Cultural Fest,56,8
+02-01-2025 09:00,Thursday,Cloudy,None,26,9
+02-01-2025 10:00,Thursday,Sunny,None,46,10
+02-01-2025 11:00,Thursday,Sunny,Exam Week,62,11
+02-01-2025 12:00,Thursday,Cloudy,Exam Week,76,12
+02-01-2025 13:00,Thursday,Cloudy,None,20,13
+02-01-2025 14:00,Thursday,Cloudy,Cultural Fest,74,14
+02-01-2025 15:00,Thursday,Snowy,Holiday,82,15
+02-01-2025 16:00,Thursday,Cloudy,None,38,16
+02-01-2025 17:00,Thursday,Rainy,None,40,17
+02-01-2025 18:00,Thursday,Snowy,None,13,18
+02-01-2025 19:00,Thursday,Sunny,None,51,19
+02-01-2025 20:00,Thursday,Cloudy,Cultural Fest,53,20
+02-01-2025 21:00,Thursday,Rainy,None,69,21
+02-01-2025 22:00,Thursday,Rainy,Cultural Fest,93,22
+02-01-2025 23:00,Thursday,Sunny,None,23,23
+03-01-2025 00:00,Friday,Snowy,None,52,0
+03-01-2025 01:00,Friday,Snowy,None,37,1
+03-01-2025 02:00,Friday,Rainy,Cultural Fest,64,2
+03-01-2025 03:00,Friday,Rainy,None,36,3
+03-01-2025 04:00,Friday,Sunny,None,30,4
+03-01-2025 05:00,Friday,Cloudy,None,45,5
+03-01-2025 06:00,Friday,Sunny,None,10,6
+03-01-2025 07:00,Friday,Cloudy,Holiday,86,7
+03-01-2025 08:00,Friday,Cloudy,Exam Week,81,8
+03-01-2025 09:00,Friday,Sunny,Exam Week,49,9
+03-01-2025 10:00,Friday,Rainy,Holiday,62,10
+03-01-2025 11:00,Friday,Cloudy,None,24,11
+03-01-2025 12:00,Friday,Rainy,None,54,12
+03-01-2025 13:00,Friday,Sunny,Cultural Fest,83,13
+03-01-2025 14:00,Friday,Sunny,Exam Week,76,14
+03-01-2025 15:00,Friday,Sunny,Holiday,40,15
+03-01-2025 16:00,Friday,Snowy,None,22,16
+03-01-2025 17:00,Friday,Snowy,None,21,17
+03-01-2025 18:00,Friday,Cloudy,None,18,18
+03-01-2025 19:00,Friday,Cloudy,None,37,19
+03-01-2025 20:00,Friday,Snowy,None,17,20
+03-01-2025 21:00,Friday,Sunny,None,38,21
+03-01-2025 22:00,Friday,Sunny,None,14,22
+03-01-2025 23:00,Friday,Snowy,None,43,23
+04-01-2025 00:00,Saturday,Snowy,None,37,0
+04-01-2025 01:00,Saturday,Sunny,None,0,1
+04-01-2025 02:00,Saturday,Rainy,Cultural Fest,38,2
+04-01-2025 03:00,Saturday,Rainy,None,44,3
+04-01-2025 04:00,Saturday,Rainy,None,54,4
+04-01-2025 05:00,Saturday,Sunny,None,20,5
+04-01-2025 06:00,Saturday,Snowy,None,0,6
+04-01-2025 07:00,Saturday,Sunny,None,9,7
+04-01-2025 08:00,Saturday,Snowy,None,37,8
+04-01-2025 09:00,Saturday,Snowy,Cultural Fest,33,9
+04-01-2025 10:00,Saturday,Snowy,None,34,10
+04-01-2025 11:00,Saturday,Rainy,None,13,11
+04-01-2025 12:00,Saturday,Rainy,None,36,12
+04-01-2025 13:00,Saturday,Cloudy,None,0,13
+04-01-2025 14:00,Saturday,Cloudy,None,28,14
+04-01-2025 15:00,Saturday,Cloudy,Exam Week,48,15
+04-01-2025 16:00,Saturday,Sunny,None,29,16
+04-01-2025 17:00,Saturday,Rainy,None,39,17
+04-01-2025 18:00,Saturday,Rainy,None,14,18
+04-01-2025 19:00,Saturday,Cloudy,None,0,19
+04-01-2025 20:00,Saturday,Rainy,None,17,20
+04-01-2025 21:00,Saturday,Rainy,None,30,21
+04-01-2025 22:00,Saturday,Snowy,Exam Week,20,22
+04-01-2025 23:00,Saturday,Snowy,None,1,23
+05-01-2025 00:00,Sunday,Cloudy,Holiday,64,0
+05-01-2025 01:00,Sunday,Snowy,None,0,1
+05-01-2025 02:00,Sunday,Snowy,None,38,2
+05-01-2025 03:00,Sunday,Snowy,Exam Week,38,3
+05-01-2025 04:00,Sunday,Sunny,Cultural Fest,38,4
+05-01-2025 05:00,Sunday,Snowy,Holiday,36,5
+05-01-2025 06:00,Sunday,Rainy,None,49,6
+05-01-2025 07:00,Sunday,Cloudy,None,21,7
+05-01-2025 08:00,Sunday,Rainy,Holiday,52,8
+05-01-2025 09:00,Sunday,Rainy,None,23,9
+05-01-2025 10:00,Sunday,Snowy,Holiday,39,10
+05-01-2025 11:00,Sunday,Snowy,Exam Week,68,11
+05-01-2025 12:00,Sunday,Snowy,None,7,12
+05-01-2025 13:00,Sunday,Rainy,None,10,13
+05-01-2025 14:00,Sunday,Cloudy,None,22,14
+05-01-2025 15:00,Sunday,Cloudy,Holiday,40,15
+05-01-2025 16:00,Sunday,Cloudy,None,0,16
+05-01-2025 17:00,Sunday,Sunny,None,32,17
+05-01-2025 18:00,Sunday,Cloudy,None,33,18
+05-01-2025 19:00,Sunday,Snowy,None,34,19
+05-01-2025 20:00,Sunday,Cloudy,None,30,20
+05-01-2025 21:00,Sunday,Sunny,Exam Week,27,21
+05-01-2025 22:00,Sunday,Cloudy,None,36,22
+05-01-2025 23:00,Sunday,Rainy,Holiday,58,23
+06-01-2025 00:00,Monday,Rainy,None,52,0
+06-01-2025 01:00,Monday,Snowy,None,40,1
+06-01-2025 02:00,Monday,Rainy,None,72,2
+06-01-2025 03:00,Monday,Cloudy,None,41,3
+06-01-2025 04:00,Monday,Cloudy,None,16,4
+06-01-2025 05:00,Monday,Rainy,Exam Week,84,5
+06-01-2025 06:00,Monday,Sunny,Holiday,44,6
+06-01-2025 07:00,Monday,Snowy,None,54,7
+06-01-2025 08:00,Monday,Snowy,Exam Week,58,8
+06-01-2025 09:00,Monday,Rainy,None,44,9
+06-01-2025 10:00,Monday,Cloudy,Cultural Fest,79,10
+06-01-2025 11:00,Monday,Rainy,None,32,11
+06-01-2025 12:00,Monday,Sunny,None,36,12
+06-01-2025 13:00,Monday,Rainy,None,44,13
+06-01-2025 14:00,Monday,Rainy,Exam Week,60,14
+06-01-2025 15:00,Monday,Cloudy,Holiday,75,15
+06-01-2025 16:00,Monday,Sunny,Exam Week,44,16
+06-01-2025 17:00,Monday,Snowy,None,36,17
+06-01-2025 18:00,Monday,Cloudy,None,36,18
+06-01-2025 19:00,Monday,Sunny,None,26,19
+06-01-2025 20:00,Monday,Rainy,None,49,20
+06-01-2025 21:00,Monday,Cloudy,None,36,21
+06-01-2025 22:00,Monday,Sunny,Exam Week,65,22
+06-01-2025 23:00,Monday,Rainy,None,30,23
+07-01-2025 00:00,Tuesday,Rainy,None,67,0
+07-01-2025 01:00,Tuesday,Cloudy,Holiday,54,1
+07-01-2025 02:00,Tuesday,Rainy,None,38,2
+07-01-2025 03:00,Tuesday,Cloudy,Exam Week,51,3
+07-01-2025 04:00,Tuesday,Rainy,None,52,4
+07-01-2025 05:00,Tuesday,Rainy,None,51,5
+07-01-2025 06:00,Tuesday,Sunny,None,36,6
+07-01-2025 07:00,Tuesday,Rainy,None,31,7
+07-01-2025 08:00,Tuesday,Snowy,Exam Week,83,8
+07-01-2025 09:00,Tuesday,Snowy,None,39,9
+07-01-2025 10:00,Tuesday,Rainy,None,67,10
+07-01-2025 11:00,Tuesday,Snowy,Exam Week,52,11
+07-01-2025 12:00,Tuesday,Rainy,None,44,12
+07-01-2025 13:00,Tuesday,Cloudy,None,58,13
+07-01-2025 14:00,Tuesday,Cloudy,Holiday,51,14
+07-01-2025 15:00,Tuesday,Snowy,None,19,15
+07-01-2025 16:00,Tuesday,Rainy,Exam Week,88,16
+07-01-2025 17:00,Tuesday,Rainy,Holiday,57,17
+07-01-2025 18:00,Tuesday,Rainy,None,49,18
+07-01-2025 19:00,Tuesday,Cloudy,Exam Week,69,19
+07-01-2025 20:00,Tuesday,Rainy,None,48,20
+07-01-2025 21:00,Tuesday,Cloudy,Cultural Fest,41,21
+07-01-2025 22:00,Tuesday,Cloudy,None,35,22
+07-01-2025 23:00,Tuesday,Rainy,None,42,23
+08-01-2025 00:00,Wednesday,Cloudy,None,43,0
+08-01-2025 01:00,Wednesday,Rainy,Exam Week,88,1
+08-01-2025 02:00,Wednesday,Snowy,Cultural Fest,67,2
+08-01-2025 03:00,Wednesday,Rainy,Holiday,92,3
+08-01-2025 04:00,Wednesday,Snowy,Exam Week,79,4
+08-01-2025 05:00,Wednesday,Rainy,Holiday,56,5
+08-01-2025 06:00,Wednesday,Rainy,None,68,6
+08-01-2025 07:00,Wednesday,Snowy,None,17,7
+08-01-2025 08:00,Wednesday,Sunny,None,48,8
+08-01-2025 09:00,Wednesday,Sunny,None,46,9
+08-01-2025 10:00,Wednesday,Sunny,None,24,10
+08-01-2025 11:00,Wednesday,Rainy,None,38,11
+08-01-2025 12:00,Wednesday,Rainy,None,53,12
+08-01-2025 13:00,Wednesday,Rainy,None,38,13
+08-01-2025 14:00,Wednesday,Sunny,None,20,14
+08-01-2025 15:00,Wednesday,Snowy,Exam Week,52,15
+08-01-2025 16:00,Wednesday,Sunny,Holiday,63,16
+08-01-2025 17:00,Wednesday,Sunny,None,32,17
+08-01-2025 18:00,Wednesday,Sunny,None,25,18
+08-01-2025 19:00,Wednesday,Snowy,Holiday,85,19
+08-01-2025 20:00,Wednesday,Sunny,None,42,20
+08-01-2025 21:00,Wednesday,Rainy,Holiday,103,21
+08-01-2025 22:00,Wednesday,Sunny,None,32,22
+08-01-2025 23:00,Wednesday,Sunny,Exam Week,54,23
+09-01-2025 00:00,Thursday,Snowy,Cultural Fest,50,0
+09-01-2025 01:00,Thursday,Snowy,None,36,1
+09-01-2025 02:00,Thursday,Rainy,None,35,2
+09-01-2025 03:00,Thursday,Cloudy,None,36,3
+09-01-2025 04:00,Thursday,Snowy,None,57,4
+09-01-2025 05:00,Thursday,Cloudy,None,11,5
+09-01-2025 06:00,Thursday,Snowy,None,48,6
+09-01-2025 07:00,Thursday,Cloudy,None,58,7
+09-01-2025 08:00,Thursday,Snowy,Holiday,53,8
+09-01-2025 09:00,Thursday,Rainy,None,63,9
+09-01-2025 10:00,Thursday,Cloudy,None,59,10
+09-01-2025 11:00,Thursday,Sunny,None,50,11
+09-01-2025 12:00,Thursday,Cloudy,None,56,12
+09-01-2025 13:00,Thursday,Cloudy,Holiday,44,13
+09-01-2025 14:00,Thursday,Snowy,None,47,14
+09-01-2025 15:00,Thursday,Snowy,Cultural Fest,52,15
+09-01-2025 16:00,Thursday,Sunny,None,16,16
+09-01-2025 17:00,Thursday,Rainy,None,43,17
+09-01-2025 18:00,Thursday,Snowy,Cultural Fest,55,18
+09-01-2025 19:00,Thursday,Snowy,Cultural Fest,68,19
+09-01-2025 20:00,Thursday,Sunny,None,19,20
+09-01-2025 21:00,Thursday,Snowy,Holiday,43,21
+09-01-2025 22:00,Thursday,Cloudy,Holiday,63,22
+09-01-2025 23:00,Thursday,Sunny,Cultural Fest,45,23
+10-01-2025 00:00,Friday,Rainy,Holiday,60,0
+10-01-2025 01:00,Friday,Sunny,None,30,1
+10-01-2025 02:00,Friday,Sunny,None,20,2
+10-01-2025 03:00,Friday,Sunny,Exam Week,80,3
+10-01-2025 04:00,Friday,Cloudy,Cultural Fest,78,4
+10-01-2025 05:00,Friday,Snowy,None,56,5
+10-01-2025 06:00,Friday,Rainy,Cultural Fest,67,6
+10-01-2025 07:00,Friday,Sunny,None,21,7
+10-01-2025 08:00,Friday,Cloudy,None,55,8
+10-01-2025 09:00,Friday,Snowy,Holiday,79,9
+10-01-2025 10:00,Friday,Sunny,None,52,10
+10-01-2025 11:00,Friday,Snowy,Exam Week,45,11
+10-01-2025 12:00,Friday,Sunny,None,47,12
+10-01-2025 13:00,Friday,Snowy,None,31,13
+10-01-2025 14:00,Friday,Sunny,None,52,14
+10-01-2025 15:00,Friday,Rainy,None,59,15
+10-01-2025 16:00,Friday,Rainy,None,48,16
+10-01-2025 17:00,Friday,Sunny,None,30,17
+10-01-2025 18:00,Friday,Snowy,None,20,18
+10-01-2025 19:00,Friday,Sunny,Exam Week,84,19
+10-01-2025 20:00,Friday,Sunny,Exam Week,67,20
+10-01-2025 21:00,Friday,Rainy,None,37,21
+10-01-2025 22:00,Friday,Sunny,None,47,22
+10-01-2025 23:00,Friday,Rainy,None,53,23
+11-01-2025 00:00,Saturday,Rainy,Exam Week,81,0
+11-01-2025 01:00,Saturday,Sunny,None,28,1
+11-01-2025 02:00,Saturday,Snowy,None,16,2
+11-01-2025 03:00,Saturday,Snowy,Exam Week,38,3
+11-01-2025 04:00,Saturday,Sunny,None,23,4
+11-01-2025 05:00,Saturday,Cloudy,None,1,5
+11-01-2025 06:00,Saturday,Cloudy,None,27,6
+11-01-2025 07:00,Saturday,Snowy,Cultural Fest,37,7
+11-01-2025 08:00,Saturday,Cloudy,None,6,8
+11-01-2025 09:00,Saturday,Sunny,Cultural Fest,24,9
+11-01-2025 10:00,Saturday,Snowy,None,11,10
+11-01-2025 11:00,Saturday,Rainy,Holiday,43,11
+11-01-2025 12:00,Saturday,Sunny,Cultural Fest,49,12
+11-01-2025 13:00,Saturday,Cloudy,None,21,13
+11-01-2025 14:00,Saturday,Snowy,None,37,14
+11-01-2025 15:00,Saturday,Cloudy,Exam Week,48,15
+11-01-2025 16:00,Saturday,Cloudy,None,2,16
+11-01-2025 17:00,Saturday,Rainy,None,13,17
+11-01-2025 18:00,Saturday,Snowy,None,3,18
+11-01-2025 19:00,Saturday,Rainy,None,26,19
+11-01-2025 20:00,Saturday,Snowy,None,2,20
+11-01-2025 21:00,Saturday,Rainy,None,42,21
+11-01-2025 22:00,Saturday,Rainy,Holiday,64,22
+11-01-2025 23:00,Saturday,Cloudy,Cultural Fest,32,23
+12-01-2025 00:00,Sunday,Rainy,Cultural Fest,50,0
+12-01-2025 01:00,Sunday,Cloudy,Holiday,55,1
+12-01-2025 02:00,Sunday,Rainy,Holiday,68,2
+12-01-2025 03:00,Sunday,Rainy,None,13,3
+12-01-2025 04:00,Sunday,Cloudy,None,8,4
+12-01-2025 05:00,Sunday,Rainy,None,31,5
+12-01-2025 06:00,Sunday,Cloudy,Cultural Fest,50,6
+12-01-2025 07:00,Sunday,Snowy,None,0,7
+12-01-2025 08:00,Sunday,Snowy,None,0,8
+12-01-2025 09:00,Sunday,Snowy,None,38,9
+12-01-2025 10:00,Sunday,Cloudy,None,0,10
+12-01-2025 11:00,Sunday,Cloudy,None,6,11
+12-01-2025 12:00,Sunday,Snowy,None,0,12
+12-01-2025 13:00,Sunday,Rainy,None,21,13
+12-01-2025 14:00,Sunday,Cloudy,Exam Week,44,14
+12-01-2025 15:00,Sunday,Rainy,None,11,15
+12-01-2025 16:00,Sunday,Snowy,Holiday,25,16
+12-01-2025 17:00,Sunday,Snowy,None,10,17
+12-01-2025 18:00,Sunday,Cloudy,None,20,18
+12-01-2025 19:00,Sunday,Rainy,Cultural Fest,67,19
+12-01-2025 20:00,Sunday,Sunny,None,31,20
+12-01-2025 21:00,Sunday,Snowy,None,6,21
+12-01-2025 22:00,Sunday,Sunny,None,16,22
+12-01-2025 23:00,Sunday,Snowy,Exam Week,36,23
+13-01-2025 00:00,Monday,Snowy,None,43,0
+13-01-2025 01:00,Monday,Rainy,None,27,1
+13-01-2025 02:00,Monday,Cloudy,None,33,2
+13-01-2025 03:00,Monday,Rainy,None,43,3
+13-01-2025 04:00,Monday,Sunny,None,17,4
+13-01-2025 05:00,Monday,Cloudy,None,26,5
+13-01-2025 06:00,Monday,Snowy,Exam Week,83,6
+13-01-2025 07:00,Monday,Snowy,None,13,7
+13-01-2025 08:00,Monday,Rainy,None,58,8
+13-01-2025 09:00,Monday,Snowy,None,47,9
+13-01-2025 10:00,Monday,Rainy,None,52,10
+13-01-2025 11:00,Monday,Rainy,Cultural Fest,59,11
+13-01-2025 12:00,Monday,Cloudy,None,26,12
+13-01-2025 13:00,Monday,Cloudy,Holiday,63,13
+13-01-2025 14:00,Monday,Snowy,None,20,14
+13-01-2025 15:00,Monday,Sunny,Cultural Fest,62,15
+13-01-2025 16:00,Monday,Cloudy,Cultural Fest,52,16
+13-01-2025 17:00,Monday,Cloudy,Exam Week,73,17
+13-01-2025 18:00,Monday,Rainy,Cultural Fest,73,18
+13-01-2025 19:00,Monday,Cloudy,None,42,19
+13-01-2025 20:00,Monday,Cloudy,None,52,20
+13-01-2025 21:00,Monday,Cloudy,Cultural Fest,68,21
+13-01-2025 22:00,Monday,Rainy,None,40,22
+13-01-2025 23:00,Monday,Rainy,Holiday,70,23
+14-01-2025 00:00,Tuesday,Snowy,Exam Week,76,0
+14-01-2025 01:00,Tuesday,Cloudy,None,20,1
+14-01-2025 02:00,Tuesday,Cloudy,None,27,2
+14-01-2025 03:00,Tuesday,Sunny,None,32,3
+14-01-2025 04:00,Tuesday,Cloudy,None,43,4
+14-01-2025 05:00,Tuesday,Cloudy,None,32,5
+14-01-2025 06:00,Tuesday,Rainy,None,61,6
+14-01-2025 07:00,Tuesday,Rainy,Holiday,92,7
+14-01-2025 08:00,Tuesday,Sunny,Holiday,53,8
+14-01-2025 09:00,Tuesday,Cloudy,None,38,9
+14-01-2025 10:00,Tuesday,Sunny,Holiday,81,10
+14-01-2025 11:00,Tuesday,Rainy,Exam Week,61,11
+14-01-2025 12:00,Tuesday,Rainy,Exam Week,81,12
+14-01-2025 13:00,Tuesday,Snowy,Exam Week,63,13
+14-01-2025 14:00,Tuesday,Rainy,None,51,14
+14-01-2025 15:00,Tuesday,Sunny,None,52,15
+14-01-2025 16:00,Tuesday,Rainy,Exam Week,78,16
+14-01-2025 17:00,Tuesday,Sunny,None,49,17
+14-01-2025 18:00,Tuesday,Sunny,Holiday,76,18
+14-01-2025 19:00,Tuesday,Cloudy,None,21,19
+14-01-2025 20:00,Tuesday,Snowy,None,37,20
+14-01-2025 21:00,Tuesday,Snowy,None,37,21
+14-01-2025 22:00,Tuesday,Sunny,Cultural Fest,56,22
+14-01-2025 23:00,Tuesday,Sunny,Exam Week,62,23
+15-01-2025 00:00,Wednesday,Snowy,Holiday,47,0
+15-01-2025 01:00,Wednesday,Snowy,Holiday,57,1
+15-01-2025 02:00,Wednesday,Sunny,None,22,2
+15-01-2025 03:00,Wednesday,Snowy,None,23,3
+15-01-2025 04:00,Wednesday,Snowy,Exam Week,51,4
+15-01-2025 05:00,Wednesday,Snowy,None,43,5
+15-01-2025 06:00,Wednesday,Rainy,None,68,6
+15-01-2025 07:00,Wednesday,Cloudy,Holiday,49,7
+15-01-2025 08:00,Wednesday,Sunny,Holiday,67,8
+15-01-2025 09:00,Wednesday,Rainy,Exam Week,58,9
+15-01-2025 10:00,Wednesday,Sunny,Holiday,62,10
+15-01-2025 11:00,Wednesday,Cloudy,None,55,11
+15-01-2025 12:00,Wednesday,Cloudy,Exam Week,69,12
+15-01-2025 13:00,Wednesday,Sunny,Exam Week,53,13
+15-01-2025 14:00,Wednesday,Cloudy,None,53,14
+15-01-2025 15:00,Wednesday,Sunny,None,57,15
+15-01-2025 16:00,Wednesday,Rainy,None,73,16
+15-01-2025 17:00,Wednesday,Rainy,Exam Week,95,17
+15-01-2025 18:00,Wednesday,Snowy,None,10,18
+15-01-2025 19:00,Wednesday,Snowy,None,30,19
+15-01-2025 20:00,Wednesday,Rainy,Exam Week,99,20
+15-01-2025 21:00,Wednesday,Cloudy,None,58,21
+15-01-2025 22:00,Wednesday,Rainy,None,44,22
+15-01-2025 23:00,Wednesday,Cloudy,Exam Week,82,23
+16-01-2025 00:00,Thursday,Rainy,Holiday,93,0
+16-01-2025 01:00,Thursday,Cloudy,Cultural Fest,43,1
+16-01-2025 02:00,Thursday,Rainy,None,56,2
+16-01-2025 03:00,Thursday,Sunny,Cultural Fest,81,3
+16-01-2025 04:00,Thursday,Rainy,None,32,4
+16-01-2025 05:00,Thursday,Snowy,Cultural Fest,65,5
+16-01-2025 06:00,Thursday,Cloudy,None,41,6
+16-01-2025 07:00,Thursday,Sunny,None,15,7
+16-01-2025 08:00,Thursday,Cloudy,Exam Week,46,8
+16-01-2025 09:00,Thursday,Cloudy,None,44,9
+16-01-2025 10:00,Thursday,Sunny,Cultural Fest,50,10
+16-01-2025 11:00,Thursday,Rainy,None,47,11
+16-01-2025 12:00,Thursday,Snowy,Exam Week,78,12
+16-01-2025 13:00,Thursday,Cloudy,Cultural Fest,71,13
+16-01-2025 14:00,Thursday,Sunny,Cultural Fest,41,14
+16-01-2025 15:00,Thursday,Sunny,None,37,15
+16-01-2025 16:00,Thursday,Cloudy,Holiday,56,16
+16-01-2025 17:00,Thursday,Cloudy,None,39,17
+16-01-2025 18:00,Thursday,Sunny,None,16,18
+16-01-2025 19:00,Thursday,Rainy,Holiday,61,19
+16-01-2025 20:00,Thursday,Sunny,None,37,20
+16-01-2025 21:00,Thursday,Rainy,None,72,21
+16-01-2025 22:00,Thursday,Sunny,None,27,22
+16-01-2025 23:00,Thursday,Cloudy,None,39,23
+17-01-2025 00:00,Friday,Sunny,None,33,0
+17-01-2025 01:00,Friday,Rainy,None,53,1
+17-01-2025 02:00,Friday,Sunny,None,21,2
+17-01-2025 03:00,Friday,Snowy,None,42,3
+17-01-2025 04:00,Friday,Rainy,None,55,4
+17-01-2025 05:00,Friday,Snowy,None,31,5
+17-01-2025 06:00,Friday,Sunny,Exam Week,84,6
+17-01-2025 07:00,Friday,Sunny,Exam Week,84,7
+17-01-2025 08:00,Friday,Rainy,None,59,8
+17-01-2025 09:00,Friday,Cloudy,None,42,9
+17-01-2025 10:00,Friday,Sunny,Cultural Fest,83,10
+17-01-2025 11:00,Friday,Cloudy,Cultural Fest,67,11
+17-01-2025 12:00,Friday,Rainy,Cultural Fest,94,12
+17-01-2025 13:00,Friday,Rainy,Exam Week,84,13
+17-01-2025 14:00,Friday,Cloudy,Cultural Fest,52,14
+17-01-2025 15:00,Friday,Sunny,Holiday,74,15
+17-01-2025 16:00,Friday,Rainy,None,32,16
+17-01-2025 17:00,Friday,Snowy,None,28,17
+17-01-2025 18:00,Friday,Cloudy,Cultural Fest,74,18
+17-01-2025 19:00,Friday,Cloudy,None,22,19
+17-01-2025 20:00,Friday,Snowy,Holiday,51,20
+17-01-2025 21:00,Friday,Snowy,Exam Week,87,21
+17-01-2025 22:00,Friday,Sunny,None,18,22
+17-01-2025 23:00,Friday,Rainy,None,35,23
+18-01-2025 00:00,Saturday,Sunny,None,30,0
+18-01-2025 01:00,Saturday,Rainy,None,27,1
+18-01-2025 02:00,Saturday,Sunny,None,0,2
+18-01-2025 03:00,Saturday,Snowy,None,26,3
+18-01-2025 04:00,Saturday,Sunny,None,29,4
+18-01-2025 05:00,Saturday,Sunny,Exam Week,49,5
+18-01-2025 06:00,Saturday,Cloudy,None,0,6
+18-01-2025 07:00,Saturday,Rainy,None,26,7
+18-01-2025 08:00,Saturday,Cloudy,None,35,8
+18-01-2025 09:00,Saturday,Rainy,None,27,9
+18-01-2025 10:00,Saturday,Rainy,None,39,10
+18-01-2025 11:00,Saturday,Rainy,Exam Week,83,11
+18-01-2025 12:00,Saturday,Cloudy,None,23,12
+18-01-2025 13:00,Saturday,Rainy,None,29,13
+18-01-2025 14:00,Saturday,Cloudy,None,8,14
+18-01-2025 15:00,Saturday,Snowy,None,25,15
+18-01-2025 16:00,Saturday,Cloudy,Holiday,41,16
+18-01-2025 17:00,Saturday,Sunny,None,35,17
+18-01-2025 18:00,Saturday,Rainy,None,35,18
+18-01-2025 19:00,Saturday,Snowy,Exam Week,24,19
+18-01-2025 20:00,Saturday,Sunny,None,3,20
+18-01-2025 21:00,Saturday,Sunny,Holiday,42,21
+18-01-2025 22:00,Saturday,Rainy,None,43,22
+18-01-2025 23:00,Saturday,Rainy,Cultural Fest,66,23
+19-01-2025 00:00,Sunday,Rainy,Cultural Fest,76,0
+19-01-2025 01:00,Sunday,Sunny,None,16,1
+19-01-2025 02:00,Sunday,Rainy,None,16,2
+19-01-2025 03:00,Sunday,Snowy,Cultural Fest,51,3
+19-01-2025 04:00,Sunday,Rainy,Exam Week,53,4
+19-01-2025 05:00,Sunday,Cloudy,None,32,5
+19-01-2025 06:00,Sunday,Rainy,None,20,6
+19-01-2025 07:00,Sunday,Cloudy,None,5,7
+19-01-2025 08:00,Sunday,Sunny,None,37,8
+19-01-2025 09:00,Sunday,Sunny,Exam Week,48,9
+19-01-2025 10:00,Sunday,Rainy,None,32,10
+19-01-2025 11:00,Sunday,Snowy,None,0,11
+19-01-2025 12:00,Sunday,Sunny,Holiday,40,12
+19-01-2025 13:00,Sunday,Cloudy,Exam Week,54,13
+19-01-2025 14:00,Sunday,Cloudy,Holiday,45,14
+19-01-2025 15:00,Sunday,Sunny,Holiday,63,15
+19-01-2025 16:00,Sunday,Snowy,None,0,16
+19-01-2025 17:00,Sunday,Rainy,None,36,17
+19-01-2025 18:00,Sunday,Rainy,Holiday,55,18
+19-01-2025 19:00,Sunday,Sunny,Holiday,41,19
+19-01-2025 20:00,Sunday,Snowy,None,32,20
+19-01-2025 21:00,Sunday,Cloudy,None,18,21
+19-01-2025 22:00,Sunday,Cloudy,Cultural Fest,69,22
+19-01-2025 23:00,Sunday,Rainy,None,35,23
+20-01-2025 00:00,Monday,Cloudy,Cultural Fest,53,0
+20-01-2025 01:00,Monday,Snowy,None,37,1
+20-01-2025 02:00,Monday,Cloudy,None,25,2
+20-01-2025 03:00,Monday,Sunny,Holiday,44,3
+20-01-2025 04:00,Monday,Sunny,Cultural Fest,89,4
+20-01-2025 05:00,Monday,Cloudy,None,47,5
+20-01-2025 06:00,Monday,Sunny,None,22,6
+20-01-2025 07:00,Monday,Cloudy,Holiday,64,7
+20-01-2025 08:00,Monday,Snowy,None,18,8
+20-01-2025 09:00,Monday,Sunny,Exam Week,59,9
+20-01-2025 10:00,Monday,Sunny,Holiday,58,10
+20-01-2025 11:00,Monday,Sunny,Holiday,45,11
+20-01-2025 12:00,Monday,Snowy,Holiday,51,12
+20-01-2025 13:00,Monday,Snowy,None,10,13
+20-01-2025 14:00,Monday,Cloudy,None,32,14
+20-01-2025 15:00,Monday,Snowy,Cultural Fest,68,15
+20-01-2025 16:00,Monday,Snowy,None,10,16
+20-01-2025 17:00,Monday,Snowy,Cultural Fest,75,17
+20-01-2025 18:00,Monday,Snowy,Cultural Fest,48,18
+20-01-2025 19:00,Monday,Rainy,None,55,19
+20-01-2025 20:00,Monday,Cloudy,Exam Week,52,20
+20-01-2025 21:00,Monday,Rainy,None,60,21
+20-01-2025 22:00,Monday,Cloudy,Cultural Fest,52,22
+20-01-2025 23:00,Monday,Rainy,None,43,23
+21-01-2025 00:00,Tuesday,Cloudy,None,48,0
+21-01-2025 01:00,Tuesday,Sunny,None,12,1
+21-01-2025 02:00,Tuesday,Rainy,Holiday,94,2
+21-01-2025 03:00,Tuesday,Snowy,None,19,3
+21-01-2025 04:00,Tuesday,Rainy,None,68,4
+21-01-2025 05:00,Tuesday,Sunny,None,24,5
+21-01-2025 06:00,Tuesday,Snowy,None,46,6
+21-01-2025 07:00,Tuesday,Rainy,None,37,7
+21-01-2025 08:00,Tuesday,Cloudy,None,58,8
+21-01-2025 09:00,Tuesday,Cloudy,Holiday,54,9
+21-01-2025 10:00,Tuesday,Cloudy,Cultural Fest,74,10
+21-01-2025 11:00,Tuesday,Sunny,None,29,11
+21-01-2025 12:00,Tuesday,Sunny,None,36,12
+21-01-2025 13:00,Tuesday,Rainy,None,73,13
+21-01-2025 14:00,Tuesday,Rainy,Cultural Fest,94,14
+21-01-2025 15:00,Tuesday,Sunny,None,18,15
+21-01-2025 16:00,Tuesday,Snowy,Exam Week,79,16
+21-01-2025 17:00,Tuesday,Sunny,None,51,17
+21-01-2025 18:00,Tuesday,Cloudy,None,12,18
+21-01-2025 19:00,Tuesday,Sunny,None,17,19
+21-01-2025 20:00,Tuesday,Cloudy,None,49,20
+21-01-2025 21:00,Tuesday,Snowy,None,41,21
+21-01-2025 22:00,Tuesday,Snowy,None,36,22
+21-01-2025 23:00,Tuesday,Snowy,None,49,23
+22-01-2025 00:00,Wednesday,Sunny,None,46,0
+22-01-2025 01:00,Wednesday,Rainy,None,56,1
+22-01-2025 02:00,Wednesday,Cloudy,Holiday,43,2
+22-01-2025 03:00,Wednesday,Snowy,Exam Week,78,3
+22-01-2025 04:00,Wednesday,Snowy,Cultural Fest,81,4
+22-01-2025 05:00,Wednesday,Snowy,None,35,5
+22-01-2025 06:00,Wednesday,Sunny,None,59,6
+22-01-2025 07:00,Wednesday,Sunny,None,35,7
+22-01-2025 08:00,Wednesday,Cloudy,None,35,8
+22-01-2025 09:00,Wednesday,Snowy,None,19,9
+22-01-2025 10:00,Wednesday,Sunny,Cultural Fest,47,10
+22-01-2025 11:00,Wednesday,Snowy,Exam Week,49,11
+22-01-2025 12:00,Wednesday,Snowy,None,26,12
+22-01-2025 13:00,Wednesday,Cloudy,None,55,13
+22-01-2025 14:00,Wednesday,Sunny,Holiday,71,14
+22-01-2025 15:00,Wednesday,Sunny,None,53,15
+22-01-2025 16:00,Wednesday,Rainy,Exam Week,64,16
+22-01-2025 17:00,Wednesday,Snowy,Exam Week,52,17
+22-01-2025 18:00,Wednesday,Rainy,Exam Week,80,18
+22-01-2025 19:00,Wednesday,Rainy,Cultural Fest,89,19
+22-01-2025 20:00,Wednesday,Sunny,None,24,20
+22-01-2025 21:00,Wednesday,Rainy,None,52,21
+22-01-2025 22:00,Wednesday,Rainy,None,68,22
+22-01-2025 23:00,Wednesday,Snowy,Holiday,54,23
+23-01-2025 00:00,Thursday,Sunny,None,27,0
+23-01-2025 01:00,Thursday,Snowy,None,15,1
+23-01-2025 02:00,Thursday,Snowy,None,47,2
+23-01-2025 03:00,Thursday,Rainy,None,73,3
+23-01-2025 04:00,Thursday,Sunny,None,43,4
+23-01-2025 05:00,Thursday,Cloudy,Holiday,85,5
+23-01-2025 06:00,Thursday,Snowy,None,26,6
+23-01-2025 07:00,Thursday,Rainy,Holiday,89,7
+23-01-2025 08:00,Thursday,Snowy,None,38,8
+23-01-2025 09:00,Thursday,Rainy,None,25,9
+23-01-2025 10:00,Thursday,Sunny,Exam Week,40,10
+23-01-2025 11:00,Thursday,Cloudy,Holiday,65,11
+23-01-2025 12:00,Thursday,Snowy,Holiday,49,12
+23-01-2025 13:00,Thursday,Rainy,None,27,13
+23-01-2025 14:00,Thursday,Cloudy,None,59,14
+23-01-2025 15:00,Thursday,Cloudy,Cultural Fest,67,15
+23-01-2025 16:00,Thursday,Snowy,None,36,16
+23-01-2025 17:00,Thursday,Snowy,None,30,17
+23-01-2025 18:00,Thursday,Rainy,None,69,18
+23-01-2025 19:00,Thursday,Sunny,Cultural Fest,56,19
+23-01-2025 20:00,Thursday,Rainy,None,35,20
+23-01-2025 21:00,Thursday,Rainy,Exam Week,79,21
+23-01-2025 22:00,Thursday,Cloudy,None,29,22
+23-01-2025 23:00,Thursday,Snowy,None,40,23
+24-01-2025 00:00,Friday,Snowy,Exam Week,81,0
+24-01-2025 01:00,Friday,Sunny,None,11,1
+24-01-2025 02:00,Friday,Snowy,None,41,2
+24-01-2025 03:00,Friday,Sunny,None,20,3
+24-01-2025 04:00,Friday,Cloudy,None,23,4
+24-01-2025 05:00,Friday,Sunny,None,51,5
+24-01-2025 06:00,Friday,Cloudy,Holiday,56,6
+24-01-2025 07:00,Friday,Sunny,Holiday,89,7
+24-01-2025 08:00,Friday,Cloudy,None,16,8
+24-01-2025 09:00,Friday,Sunny,None,17,9
+24-01-2025 10:00,Friday,Snowy,None,56,10
+24-01-2025 11:00,Friday,Cloudy,None,48,11
+24-01-2025 12:00,Friday,Cloudy,Cultural Fest,86,12
+24-01-2025 13:00,Friday,Rainy,None,38,13
+24-01-2025 14:00,Friday,Cloudy,None,52,14
+24-01-2025 15:00,Friday,Sunny,None,13,15
+24-01-2025 16:00,Friday,Cloudy,None,31,16
+24-01-2025 17:00,Friday,Cloudy,None,26,17
+24-01-2025 18:00,Friday,Cloudy,Cultural Fest,74,18
+24-01-2025 19:00,Friday,Cloudy,None,58,19
+24-01-2025 20:00,Friday,Snowy,Cultural Fest,43,20
+24-01-2025 21:00,Friday,Rainy,None,63,21
+24-01-2025 22:00,Friday,Cloudy,Cultural Fest,43,22
+24-01-2025 23:00,Friday,Cloudy,None,43,23
+25-01-2025 00:00,Saturday,Cloudy,Exam Week,35,0
+25-01-2025 01:00,Saturday,Snowy,Holiday,56,1
+25-01-2025 02:00,Saturday,Rainy,None,9,2
+25-01-2025 03:00,Saturday,Snowy,Cultural Fest,55,3
+25-01-2025 04:00,Saturday,Rainy,None,13,4
+25-01-2025 05:00,Saturday,Snowy,Cultural Fest,43,5
+25-01-2025 06:00,Saturday,Rainy,Exam Week,57,6
+25-01-2025 07:00,Saturday,Snowy,None,30,7
+25-01-2025 08:00,Saturday,Snowy,Holiday,59,8
+25-01-2025 09:00,Saturday,Sunny,None,22,9
+25-01-2025 10:00,Saturday,Sunny,None,12,10
+25-01-2025 11:00,Saturday,Snowy,None,32,11
+25-01-2025 12:00,Saturday,Cloudy,None,13,12
+25-01-2025 13:00,Saturday,Rainy,None,41,13
+25-01-2025 14:00,Saturday,Sunny,Exam Week,65,14
+25-01-2025 15:00,Saturday,Snowy,Holiday,21,15
+25-01-2025 16:00,Saturday,Cloudy,None,2,16
+25-01-2025 17:00,Saturday,Sunny,None,37,17
+25-01-2025 18:00,Saturday,Cloudy,Exam Week,44,18
+25-01-2025 19:00,Saturday,Cloudy,None,17,19
+25-01-2025 20:00,Saturday,Rainy,Holiday,66,20
+25-01-2025 21:00,Saturday,Cloudy,None,0,21
+25-01-2025 22:00,Saturday,Rainy,None,34,22
+25-01-2025 23:00,Saturday,Rainy,Exam Week,78,23
+26-01-2025 00:00,Sunday,Rainy,None,26,0
+26-01-2025 01:00,Sunday,Rainy,None,49,1
+26-01-2025 02:00,Sunday,Rainy,Holiday,55,2
+26-01-2025 03:00,Sunday,Snowy,None,9,3
+26-01-2025 04:00,Sunday,Cloudy,None,39,4
+26-01-2025 05:00,Sunday,Snowy,Cultural Fest,69,5
+26-01-2025 06:00,Sunday,Snowy,Exam Week,62,6
+26-01-2025 07:00,Sunday,Snowy,None,14,7
+26-01-2025 08:00,Sunday,Cloudy,None,16,8
+26-01-2025 09:00,Sunday,Rainy,None,15,9
+26-01-2025 10:00,Sunday,Cloudy,None,0,10
+26-01-2025 11:00,Sunday,Sunny,None,31,11
+26-01-2025 12:00,Sunday,Sunny,None,34,12
+26-01-2025 13:00,Sunday,Rainy,None,47,13
+26-01-2025 14:00,Sunday,Cloudy,Holiday,44,14
+26-01-2025 15:00,Sunday,Sunny,Exam Week,48,15
+26-01-2025 16:00,Sunday,Cloudy,None,13,16
+26-01-2025 17:00,Sunday,Sunny,Cultural Fest,39,17
+26-01-2025 18:00,Sunday,Sunny,None,12,18
+26-01-2025 19:00,Sunday,Cloudy,None,31,19
+26-01-2025 20:00,Sunday,Sunny,None,0,20
+26-01-2025 21:00,Sunday,Snowy,Exam Week,33,21
+26-01-2025 22:00,Sunday,Snowy,None,33,22
+26-01-2025 23:00,Sunday,Rainy,None,36,23
+27-01-2025 00:00,Monday,Sunny,None,20,0
+27-01-2025 01:00,Monday,Cloudy,None,45,1
+27-01-2025 02:00,Monday,Sunny,None,12,2
+27-01-2025 03:00,Monday,Rainy,None,43,3
+27-01-2025 04:00,Monday,Sunny,Cultural Fest,62,4
+27-01-2025 05:00,Monday,Cloudy,Holiday,81,5
+27-01-2025 06:00,Monday,Rainy,None,26,6
+27-01-2025 07:00,Monday,Snowy,Exam Week,77,7
+27-01-2025 08:00,Monday,Snowy,None,38,8
+27-01-2025 09:00,Monday,Snowy,Exam Week,44,9
+27-01-2025 10:00,Monday,Snowy,Holiday,81,10
+27-01-2025 11:00,Monday,Sunny,None,32,11
+27-01-2025 12:00,Monday,Sunny,None,49,12
+27-01-2025 13:00,Monday,Cloudy,Holiday,79,13
+27-01-2025 14:00,Monday,Snowy,None,26,14
+27-01-2025 15:00,Monday,Cloudy,None,56,15
+27-01-2025 16:00,Monday,Cloudy,None,19,16
+27-01-2025 17:00,Monday,Rainy,Exam Week,104,17
+27-01-2025 18:00,Monday,Cloudy,Holiday,73,18
+27-01-2025 19:00,Monday,Cloudy,None,59,19
+27-01-2025 20:00,Monday,Snowy,Holiday,64,20
+27-01-2025 21:00,Monday,Cloudy,None,43,21
+27-01-2025 22:00,Monday,Snowy,None,50,22
+27-01-2025 23:00,Monday,Cloudy,None,41,23
+28-01-2025 00:00,Tuesday,Cloudy,None,20,0
+28-01-2025 01:00,Tuesday,Cloudy,None,24,1
+28-01-2025 02:00,Tuesday,Rainy,None,41,2
+28-01-2025 03:00,Tuesday,Cloudy,Holiday,58,3
+28-01-2025 04:00,Tuesday,Cloudy,Exam Week,84,4
+28-01-2025 05:00,Tuesday,Rainy,Cultural Fest,71,5
+28-01-2025 06:00,Tuesday,Snowy,Cultural Fest,85,6
+28-01-2025 07:00,Tuesday,Cloudy,None,43,7
+28-01-2025 08:00,Tuesday,Sunny,Cultural Fest,50,8
+28-01-2025 09:00,Tuesday,Sunny,None,32,9
+28-01-2025 10:00,Tuesday,Cloudy,Exam Week,86,10
+28-01-2025 11:00,Tuesday,Snowy,None,53,11
+28-01-2025 12:00,Tuesday,Cloudy,None,29,12
+28-01-2025 13:00,Tuesday,Sunny,None,14,13
+28-01-2025 14:00,Tuesday,Snowy,Holiday,71,14
+28-01-2025 15:00,Tuesday,Cloudy,None,33,15
+28-01-2025 16:00,Tuesday,Snowy,None,57,16
+28-01-2025 17:00,Tuesday,Rainy,Exam Week,68,17
+28-01-2025 18:00,Tuesday,Cloudy,None,46,18
+28-01-2025 19:00,Tuesday,Cloudy,None,40,19
+28-01-2025 20:00,Tuesday,Sunny,Exam Week,65,20
+28-01-2025 21:00,Tuesday,Cloudy,None,31,21
+28-01-2025 22:00,Tuesday,Snowy,None,33,22
+28-01-2025 23:00,Tuesday,Sunny,None,29,23
+29-01-2025 00:00,Wednesday,Snowy,Exam Week,53,0
+29-01-2025 01:00,Wednesday,Cloudy,Holiday,74,1
+29-01-2025 02:00,Wednesday,Snowy,Cultural Fest,89,2
+29-01-2025 03:00,Wednesday,Snowy,None,17,3
+29-01-2025 04:00,Wednesday,Rainy,None,27,4
+29-01-2025 05:00,Wednesday,Snowy,Exam Week,58,5
+29-01-2025 06:00,Wednesday,Rainy,None,37,6
+29-01-2025 07:00,Wednesday,Cloudy,None,11,7
+29-01-2025 08:00,Wednesday,Sunny,None,17,8
+29-01-2025 09:00,Wednesday,Snowy,None,21,9
+29-01-2025 10:00,Wednesday,Sunny,Holiday,48,10
+29-01-2025 11:00,Wednesday,Snowy,Exam Week,41,11
+29-01-2025 12:00,Wednesday,Snowy,None,54,12
+29-01-2025 13:00,Wednesday,Sunny,None,32,13
+29-01-2025 14:00,Wednesday,Rainy,None,69,14
+29-01-2025 15:00,Wednesday,Rainy,None,55,15
+29-01-2025 16:00,Wednesday,Snowy,Holiday,81,16
+29-01-2025 17:00,Wednesday,Sunny,Holiday,70,17
+29-01-2025 18:00,Wednesday,Sunny,Holiday,44,18
+29-01-2025 19:00,Wednesday,Rainy,None,57,19
+29-01-2025 20:00,Wednesday,Cloudy,None,50,20
+29-01-2025 21:00,Wednesday,Rainy,None,26,21
+29-01-2025 22:00,Wednesday,Snowy,Exam Week,68,22
+29-01-2025 23:00,Wednesday,Snowy,Holiday,66,23
+30-01-2025 00:00,Thursday,Cloudy,Cultural Fest,66,0
+30-01-2025 01:00,Thursday,Cloudy,None,33,1
+30-01-2025 02:00,Thursday,Snowy,Exam Week,82,2
+30-01-2025 03:00,Thursday,Snowy,Holiday,84,3
+30-01-2025 04:00,Thursday,Snowy,Cultural Fest,51,4
+30-01-2025 05:00,Thursday,Snowy,None,52,5
+30-01-2025 06:00,Thursday,Snowy,None,43,6
+30-01-2025 07:00,Thursday,Cloudy,None,30,7
+30-01-2025 08:00,Thursday,Sunny,None,23,8
+30-01-2025 09:00,Thursday,Snowy,Cultural Fest,79,9
+30-01-2025 10:00,Thursday,Rainy,None,73,10
+30-01-2025 11:00,Thursday,Snowy,None,16,11
+30-01-2025 12:00,Thursday,Snowy,None,23,12
+30-01-2025 13:00,Thursday,Sunny,Exam Week,49,13
+30-01-2025 14:00,Thursday,Sunny,None,49,14
+30-01-2025 15:00,Thursday,Cloudy,None,24,15
+30-01-2025 16:00,Thursday,Cloudy,Exam Week,71,16
+30-01-2025 17:00,Thursday,Rainy,None,65,17
+30-01-2025 18:00,Thursday,Rainy,Holiday,94,18
+30-01-2025 19:00,Thursday,Snowy,None,45,19
+30-01-2025 20:00,Thursday,Sunny,None,50,20
+30-01-2025 21:00,Thursday,Snowy,None,58,21
+30-01-2025 22:00,Thursday,Cloudy,Holiday,44,22
+30-01-2025 23:00,Thursday,Rainy,None,45,23
+31-01-2025 00:00,Friday,Cloudy,None,25,0
+31-01-2025 01:00,Friday,Sunny,Holiday,42,1
+31-01-2025 02:00,Friday,Rainy,Holiday,101,2
+31-01-2025 03:00,Friday,Snowy,None,17,3
+31-01-2025 04:00,Friday,Rainy,Exam Week,58,4
+31-01-2025 05:00,Friday,Cloudy,Holiday,53,5
+31-01-2025 06:00,Friday,Cloudy,Cultural Fest,73,6
+31-01-2025 07:00,Friday,Cloudy,None,10,7
+31-01-2025 08:00,Friday,Rainy,Cultural Fest,75,8
+31-01-2025 09:00,Friday,Snowy,Exam Week,72,9
+31-01-2025 10:00,Friday,Snowy,None,54,10
+31-01-2025 11:00,Friday,Snowy,Holiday,87,11
+31-01-2025 12:00,Friday,Sunny,Holiday,40,12
+31-01-2025 13:00,Friday,Cloudy,None,31,13
+31-01-2025 14:00,Friday,Sunny,Exam Week,64,14
+31-01-2025 15:00,Friday,Rainy,None,40,15
+31-01-2025 16:00,Friday,Snowy,None,53,16
+31-01-2025 17:00,Friday,Snowy,Holiday,43,17
+31-01-2025 18:00,Friday,Snowy,Holiday,81,18
+31-01-2025 19:00,Friday,Snowy,Cultural Fest,59,19
+31-01-2025 20:00,Friday,Cloudy,Holiday,60,20
+31-01-2025 21:00,Friday,Cloudy,Cultural Fest,46,21
+31-01-2025 22:00,Friday,Snowy,None,26,22
+31-01-2025 23:00,Friday,Snowy,None,18,23
+01-02-2025 00:00,Saturday,Snowy,Holiday,46,0
+01-02-2025 01:00,Saturday,Sunny,None,5,1
+01-02-2025 02:00,Saturday,Sunny,None,9,2
+01-02-2025 03:00,Saturday,Snowy,Cultural Fest,41,3
+01-02-2025 04:00,Saturday,Sunny,None,26,4
+01-02-2025 05:00,Saturday,Cloudy,None,32,5
+01-02-2025 06:00,Saturday,Cloudy,None,0,6
+01-02-2025 07:00,Saturday,Rainy,None,39,7
+01-02-2025 08:00,Saturday,Rainy,None,13,8
+01-02-2025 09:00,Saturday,Rainy,None,25,9
+01-02-2025 10:00,Saturday,Sunny,None,32,10
+01-02-2025 11:00,Saturday,Cloudy,None,27,11
+01-02-2025 12:00,Saturday,Cloudy,None,17,12
+01-02-2025 13:00,Saturday,Sunny,Cultural Fest,32,13
+01-02-2025 14:00,Saturday,Sunny,None,19,14
+01-02-2025 15:00,Saturday,Snowy,None,28,15
+01-02-2025 16:00,Saturday,Snowy,None,29,16
+01-02-2025 17:00,Saturday,Cloudy,None,37,17
+01-02-2025 18:00,Saturday,Rainy,None,44,18
+01-02-2025 19:00,Saturday,Snowy,None,0,19
+01-02-2025 20:00,Saturday,Cloudy,None,6,20
+01-02-2025 21:00,Saturday,Sunny,None,35,21
+01-02-2025 22:00,Saturday,Rainy,None,5,22
+01-02-2025 23:00,Saturday,Sunny,Exam Week,22,23
+02-02-2025 00:00,Sunday,Snowy,None,34,0
+02-02-2025 01:00,Sunday,Sunny,Cultural Fest,34,1
+02-02-2025 02:00,Sunday,Snowy,Cultural Fest,62,2
+02-02-2025 03:00,Sunday,Snowy,None,30,3
+02-02-2025 04:00,Sunday,Rainy,None,52,4
+02-02-2025 05:00,Sunday,Sunny,None,32,5
+02-02-2025 06:00,Sunday,Sunny,Holiday,33,6
+02-02-2025 07:00,Sunday,Sunny,None,7,7
+02-02-2025 08:00,Sunday,Snowy,Holiday,28,8
+02-02-2025 09:00,Sunday,Snowy,None,0,9
+02-02-2025 10:00,Sunday,Rainy,None,39,10
+02-02-2025 11:00,Sunday,Rainy,Holiday,46,11
+02-02-2025 12:00,Sunday,Snowy,Holiday,69,12
+02-02-2025 13:00,Sunday,Cloudy,None,0,13
+02-02-2025 14:00,Sunday,Cloudy,None,3,14
+02-02-2025 15:00,Sunday,Sunny,None,5,15
+02-02-2025 16:00,Sunday,Sunny,Exam Week,67,16
+02-02-2025 17:00,Sunday,Cloudy,None,36,17
+02-02-2025 18:00,Sunday,Rainy,Cultural Fest,56,18
+02-02-2025 19:00,Sunday,Cloudy,None,13,19
+02-02-2025 20:00,Sunday,Rainy,None,12,20
+02-02-2025 21:00,Sunday,Sunny,None,9,21
+02-02-2025 22:00,Sunday,Rainy,Holiday,59,22
+02-02-2025 23:00,Sunday,Sunny,None,39,23
+03-02-2025 00:00,Monday,Snowy,None,14,0
+03-02-2025 01:00,Monday,Cloudy,None,34,1
+03-02-2025 02:00,Monday,Cloudy,None,16,2
+03-02-2025 03:00,Monday,Cloudy,Cultural Fest,70,3
+03-02-2025 04:00,Monday,Snowy,None,42,4
+03-02-2025 05:00,Monday,Cloudy,Cultural Fest,87,5
+03-02-2025 06:00,Monday,Snowy,Cultural Fest,77,6
+03-02-2025 07:00,Monday,Cloudy,None,37,7
+03-02-2025 08:00,Monday,Cloudy,Exam Week,75,8
+03-02-2025 09:00,Monday,Rainy,Holiday,94,9
+03-02-2025 10:00,Monday,Rainy,None,62,10
+03-02-2025 11:00,Monday,Rainy,Cultural Fest,68,11
+03-02-2025 12:00,Monday,Rainy,None,69,12
+03-02-2025 13:00,Monday,Sunny,None,54,13
+03-02-2025 14:00,Monday,Rainy,None,66,14
+03-02-2025 15:00,Monday,Cloudy,None,42,15
+03-02-2025 16:00,Monday,Sunny,None,11,16
+03-02-2025 17:00,Monday,Sunny,Exam Week,65,17
+03-02-2025 18:00,Monday,Sunny,Cultural Fest,77,18
+03-02-2025 19:00,Monday,Cloudy,None,48,19
+03-02-2025 20:00,Monday,Cloudy,Cultural Fest,63,20
+03-02-2025 21:00,Monday,Rainy,Exam Week,87,21
+03-02-2025 22:00,Monday,Cloudy,None,14,22
+03-02-2025 23:00,Monday,Rainy,None,34,23
+04-02-2025 00:00,Tuesday,Cloudy,Exam Week,60,0
+04-02-2025 01:00,Tuesday,Rainy,None,55,1
+04-02-2025 02:00,Tuesday,Snowy,Holiday,86,2
+04-02-2025 03:00,Tuesday,Rainy,None,31,3
+04-02-2025 04:00,Tuesday,Sunny,None,53,4
+04-02-2025 05:00,Tuesday,Sunny,Cultural Fest,55,5
+04-02-2025 06:00,Tuesday,Sunny,Holiday,67,6
+04-02-2025 07:00,Tuesday,Rainy,Holiday,96,7
+04-02-2025 08:00,Tuesday,Sunny,Exam Week,76,8
+04-02-2025 09:00,Tuesday,Cloudy,None,45,9
+04-02-2025 10:00,Tuesday,Cloudy,None,59,10
+04-02-2025 11:00,Tuesday,Rainy,None,29,11
+04-02-2025 12:00,Tuesday,Snowy,Cultural Fest,50,12
+04-02-2025 13:00,Tuesday,Snowy,None,25,13
+04-02-2025 14:00,Tuesday,Cloudy,None,55,14
+04-02-2025 15:00,Tuesday,Sunny,Holiday,48,15
+04-02-2025 16:00,Tuesday,Sunny,Exam Week,51,16
+04-02-2025 17:00,Tuesday,Cloudy,Holiday,63,17
+04-02-2025 18:00,Tuesday,Snowy,Cultural Fest,44,18
+04-02-2025 19:00,Tuesday,Sunny,None,49,19
+04-02-2025 20:00,Tuesday,Sunny,None,59,20
+04-02-2025 21:00,Tuesday,Cloudy,None,32,21
+04-02-2025 22:00,Tuesday,Sunny,None,24,22
+04-02-2025 23:00,Tuesday,Snowy,None,12,23
+05-02-2025 00:00,Wednesday,Snowy,None,51,0
+05-02-2025 01:00,Wednesday,Snowy,None,11,1
+05-02-2025 02:00,Wednesday,Sunny,None,37,2
+05-02-2025 03:00,Wednesday,Snowy,Holiday,64,3
+05-02-2025 04:00,Wednesday,Sunny,None,56,4
+05-02-2025 05:00,Wednesday,Rainy,Exam Week,100,5
+05-02-2025 06:00,Wednesday,Snowy,Cultural Fest,64,6
+05-02-2025 07:00,Wednesday,Snowy,Holiday,68,7
+05-02-2025 08:00,Wednesday,Sunny,Exam Week,54,8
+05-02-2025 09:00,Wednesday,Snowy,None,26,9
+05-02-2025 10:00,Wednesday,Sunny,None,26,10
+05-02-2025 11:00,Wednesday,Sunny,None,28,11
+05-02-2025 12:00,Wednesday,Sunny,Holiday,50,12
+05-02-2025 13:00,Wednesday,Rainy,Cultural Fest,94,13
+05-02-2025 14:00,Wednesday,Snowy,None,31,14
+05-02-2025 15:00,Wednesday,Snowy,Exam Week,80,15
+05-02-2025 16:00,Wednesday,Sunny,None,20,16
+05-02-2025 17:00,Wednesday,Sunny,None,41,17
+05-02-2025 18:00,Wednesday,Sunny,None,35,18
+05-02-2025 19:00,Wednesday,Rainy,Cultural Fest,64,19
+05-02-2025 20:00,Wednesday,Snowy,Holiday,60,20
+05-02-2025 21:00,Wednesday,Cloudy,None,37,21
+05-02-2025 22:00,Wednesday,Cloudy,None,37,22
+05-02-2025 23:00,Wednesday,Sunny,None,25,23
+06-02-2025 00:00,Thursday,Rainy,None,44,0
+06-02-2025 01:00,Thursday,Rainy,None,42,1
+06-02-2025 02:00,Thursday,Rainy,Exam Week,102,2
+06-02-2025 03:00,Thursday,Sunny,None,24,3
+06-02-2025 04:00,Thursday,Snowy,None,22,4
+06-02-2025 05:00,Thursday,Cloudy,Cultural Fest,46,5
+06-02-2025 06:00,Thursday,Cloudy,None,16,6
+06-02-2025 07:00,Thursday,Cloudy,Holiday,79,7
+06-02-2025 08:00,Thursday,Snowy,None,10,8
+06-02-2025 09:00,Thursday,Cloudy,None,16,9
+06-02-2025 10:00,Thursday,Cloudy,Exam Week,54,10
+06-02-2025 11:00,Thursday,Rainy,None,29,11
+06-02-2025 12:00,Thursday,Cloudy,None,59,12
+06-02-2025 13:00,Thursday,Rainy,None,70,13
+06-02-2025 14:00,Thursday,Snowy,Holiday,79,14
+06-02-2025 15:00,Thursday,Rainy,None,55,15
+06-02-2025 16:00,Thursday,Sunny,None,43,16
+06-02-2025 17:00,Thursday,Cloudy,None,22,17
+06-02-2025 18:00,Thursday,Cloudy,None,34,18
+06-02-2025 19:00,Thursday,Rainy,None,74,19
+06-02-2025 20:00,Thursday,Snowy,Holiday,47,20
+06-02-2025 21:00,Thursday,Sunny,None,28,21
+06-02-2025 22:00,Thursday,Sunny,None,47,22
+06-02-2025 23:00,Thursday,Rainy,None,65,23
+07-02-2025 00:00,Friday,Cloudy,None,46,0
+07-02-2025 01:00,Friday,Rainy,None,47,1
+07-02-2025 02:00,Friday,Snowy,None,31,2
+07-02-2025 03:00,Friday,Rainy,Holiday,86,3
+07-02-2025 04:00,Friday,Sunny,None,12,4
+07-02-2025 05:00,Friday,Sunny,None,15,5
+07-02-2025 06:00,Friday,Snowy,None,47,6
+07-02-2025 07:00,Friday,Cloudy,Holiday,73,7
+07-02-2025 08:00,Friday,Cloudy,None,32,8
+07-02-2025 09:00,Friday,Rainy,Cultural Fest,61,9
+07-02-2025 10:00,Friday,Cloudy,None,54,10
+07-02-2025 11:00,Friday,Rainy,None,27,11
+07-02-2025 12:00,Friday,Snowy,Exam Week,68,12
+07-02-2025 13:00,Friday,Cloudy,None,17,13
+07-02-2025 14:00,Friday,Snowy,None,32,14
+07-02-2025 15:00,Friday,Sunny,Exam Week,84,15
+07-02-2025 16:00,Friday,Cloudy,None,18,16
+07-02-2025 17:00,Friday,Sunny,Exam Week,40,17
+07-02-2025 18:00,Friday,Rainy,Holiday,63,18
+07-02-2025 19:00,Friday,Rainy,None,58,19
+07-02-2025 20:00,Friday,Snowy,None,20,20
+07-02-2025 21:00,Friday,Rainy,None,43,21
+07-02-2025 22:00,Friday,Cloudy,None,49,22
+07-02-2025 23:00,Friday,Rainy,Exam Week,58,23
+08-02-2025 00:00,Saturday,Snowy,None,26,0
+08-02-2025 01:00,Saturday,Rainy,Cultural Fest,43,1
+08-02-2025 02:00,Saturday,Cloudy,Cultural Fest,44,2
+08-02-2025 03:00,Saturday,Sunny,Exam Week,64,3
+08-02-2025 04:00,Saturday,Cloudy,None,0,4
+08-02-2025 05:00,Saturday,Cloudy,None,18,5
+08-02-2025 06:00,Saturday,Cloudy,None,35,6
+08-02-2025 07:00,Saturday,Snowy,None,31,7
+08-02-2025 08:00,Saturday,Snowy,None,6,8
+08-02-2025 09:00,Saturday,Cloudy,Cultural Fest,23,9
+08-02-2025 10:00,Saturday,Sunny,Cultural Fest,46,10
+08-02-2025 11:00,Saturday,Rainy,None,24,11
+08-02-2025 12:00,Saturday,Cloudy,Exam Week,49,12
+08-02-2025 13:00,Saturday,Cloudy,None,0,13
+08-02-2025 14:00,Saturday,Snowy,None,7,14
+08-02-2025 15:00,Saturday,Sunny,Exam Week,69,15
+08-02-2025 16:00,Saturday,Sunny,Cultural Fest,21,16
+08-02-2025 17:00,Saturday,Sunny,None,18,17
+08-02-2025 18:00,Saturday,Cloudy,None,28,18
+08-02-2025 19:00,Saturday,Cloudy,None,0,19
+08-02-2025 20:00,Saturday,Rainy,None,49,20
+08-02-2025 21:00,Saturday,Cloudy,None,13,21
+08-02-2025 22:00,Saturday,Snowy,Cultural Fest,51,22
+08-02-2025 23:00,Saturday,Cloudy,None,39,23
+09-02-2025 00:00,Sunday,Snowy,None,0,0
+09-02-2025 01:00,Sunday,Rainy,None,18,1
+09-02-2025 02:00,Sunday,Snowy,None,5,2
+09-02-2025 03:00,Sunday,Rainy,Holiday,48,3
+09-02-2025 04:00,Sunday,Snowy,Holiday,67,4
+09-02-2025 05:00,Sunday,Snowy,None,34,5
+09-02-2025 06:00,Sunday,Cloudy,None,25,6
+09-02-2025 07:00,Sunday,Snowy,None,11,7
+09-02-2025 08:00,Sunday,Cloudy,Holiday,64,8
+09-02-2025 09:00,Sunday,Rainy,Exam Week,36,9
+09-02-2025 10:00,Sunday,Snowy,None,1,10
+09-02-2025 11:00,Sunday,Cloudy,None,12,11
+09-02-2025 12:00,Sunday,Rainy,Exam Week,36,12
+09-02-2025 13:00,Sunday,Snowy,None,35,13
+09-02-2025 14:00,Sunday,Sunny,None,0,14
+09-02-2025 15:00,Sunday,Cloudy,Exam Week,41,15
+09-02-2025 16:00,Sunday,Snowy,Cultural Fest,43,16
+09-02-2025 17:00,Sunday,Sunny,None,15,17
+09-02-2025 18:00,Sunday,Cloudy,None,11,18
+09-02-2025 19:00,Sunday,Cloudy,None,38,19
+09-02-2025 20:00,Sunday,Sunny,None,5,20
+09-02-2025 21:00,Sunday,Snowy,None,0,21
+09-02-2025 22:00,Sunday,Snowy,None,19,22
+09-02-2025 23:00,Sunday,Cloudy,None,30,23
+10-02-2025 00:00,Monday,Snowy,Exam Week,71,0
+10-02-2025 01:00,Monday,Cloudy,None,30,1
+10-02-2025 02:00,Monday,Rainy,Exam Week,81,2
+10-02-2025 03:00,Monday,Cloudy,None,19,3
+10-02-2025 04:00,Monday,Rainy,Holiday,102,4
+10-02-2025 05:00,Monday,Sunny,None,36,5
+10-02-2025 06:00,Monday,Sunny,None,13,6
+10-02-2025 07:00,Monday,Cloudy,None,58,7
+10-02-2025 08:00,Monday,Snowy,None,19,8
+10-02-2025 09:00,Monday,Rainy,None,68,9
+10-02-2025 10:00,Monday,Snowy,None,25,10
+10-02-2025 11:00,Monday,Snowy,None,17,11
+10-02-2025 12:00,Monday,Cloudy,None,50,12
+10-02-2025 13:00,Monday,Cloudy,Exam Week,43,13
+10-02-2025 14:00,Monday,Sunny,None,32,14
+10-02-2025 15:00,Monday,Sunny,None,35,15
+10-02-2025 16:00,Monday,Snowy,None,54,16
+10-02-2025 17:00,Monday,Snowy,None,40,17
+10-02-2025 18:00,Monday,Sunny,None,10,18
+10-02-2025 19:00,Monday,Cloudy,None,55,19
+10-02-2025 20:00,Monday,Rainy,None,47,20
+10-02-2025 21:00,Monday,Snowy,None,34,21
+10-02-2025 22:00,Monday,Cloudy,None,33,22
+10-02-2025 23:00,Monday,Sunny,None,31,23
+11-02-2025 00:00,Tuesday,Cloudy,Cultural Fest,79,0
+11-02-2025 01:00,Tuesday,Rainy,None,48,1
+11-02-2025 02:00,Tuesday,Rainy,None,62,2
+11-02-2025 03:00,Tuesday,Rainy,None,65,3
+11-02-2025 04:00,Tuesday,Rainy,Holiday,100,4
+11-02-2025 05:00,Tuesday,Cloudy,None,18,5
+11-02-2025 06:00,Tuesday,Cloudy,None,10,6
+11-02-2025 07:00,Tuesday,Cloudy,None,15,7
+11-02-2025 08:00,Tuesday,Rainy,None,59,8
+11-02-2025 09:00,Tuesday,Sunny,None,29,9
+11-02-2025 10:00,Tuesday,Cloudy,None,10,10
+11-02-2025 11:00,Tuesday,Sunny,Holiday,83,11
+11-02-2025 12:00,Tuesday,Sunny,None,23,12
+11-02-2025 13:00,Tuesday,Cloudy,None,54,13
+11-02-2025 14:00,Tuesday,Rainy,Exam Week,83,14
+11-02-2025 15:00,Tuesday,Rainy,None,42,15
+11-02-2025 16:00,Tuesday,Cloudy,None,12,16
+11-02-2025 17:00,Tuesday,Sunny,None,20,17
+11-02-2025 18:00,Tuesday,Cloudy,None,38,18
+11-02-2025 19:00,Tuesday,Rainy,None,70,19
+11-02-2025 20:00,Tuesday,Cloudy,Holiday,50,20
+11-02-2025 21:00,Tuesday,Sunny,None,47,21
+11-02-2025 22:00,Tuesday,Rainy,None,47,22
+11-02-2025 23:00,Tuesday,Cloudy,None,44,23
+12-02-2025 00:00,Wednesday,Snowy,None,54,0
+12-02-2025 01:00,Wednesday,Rainy,None,33,1
+12-02-2025 02:00,Wednesday,Sunny,None,24,2
+12-02-2025 03:00,Wednesday,Snowy,None,18,3
+12-02-2025 04:00,Wednesday,Cloudy,None,46,4
+12-02-2025 05:00,Wednesday,Snowy,Cultural Fest,70,5
+12-02-2025 06:00,Wednesday,Rainy,None,32,6
+12-02-2025 07:00,Wednesday,Snowy,None,37,7
+12-02-2025 08:00,Wednesday,Sunny,None,45,8
+12-02-2025 09:00,Wednesday,Sunny,None,58,9
+12-02-2025 10:00,Wednesday,Cloudy,None,59,10
+12-02-2025 11:00,Wednesday,Rainy,None,48,11
+12-02-2025 12:00,Wednesday,Cloudy,None,29,12
+12-02-2025 13:00,Wednesday,Sunny,None,57,13
+12-02-2025 14:00,Wednesday,Cloudy,None,42,14
+12-02-2025 15:00,Wednesday,Cloudy,Exam Week,44,15
+12-02-2025 16:00,Wednesday,Rainy,None,66,16
+12-02-2025 17:00,Wednesday,Rainy,None,25,17
+12-02-2025 18:00,Wednesday,Sunny,None,26,18
+12-02-2025 19:00,Wednesday,Snowy,None,31,19
+12-02-2025 20:00,Wednesday,Rainy,None,74,20
+12-02-2025 21:00,Wednesday,Snowy,Holiday,70,21
+12-02-2025 22:00,Wednesday,Rainy,Exam Week,101,22
+12-02-2025 23:00,Wednesday,Rainy,None,63,23
+13-02-2025 00:00,Thursday,Rainy,Holiday,91,0
+13-02-2025 01:00,Thursday,Sunny,None,18,1
+13-02-2025 02:00,Thursday,Sunny,None,37,2
+13-02-2025 03:00,Thursday,Sunny,None,57,3
+13-02-2025 04:00,Thursday,Sunny,None,13,4
+13-02-2025 05:00,Thursday,Snowy,None,11,5
+13-02-2025 06:00,Thursday,Sunny,None,26,6
+13-02-2025 07:00,Thursday,Cloudy,None,27,7
+13-02-2025 08:00,Thursday,Cloudy,Cultural Fest,80,8
+13-02-2025 09:00,Thursday,Rainy,Cultural Fest,88,9
+13-02-2025 10:00,Thursday,Cloudy,Exam Week,88,10
+13-02-2025 11:00,Thursday,Sunny,None,15,11
+13-02-2025 12:00,Thursday,Cloudy,None,29,12
+13-02-2025 13:00,Thursday,Snowy,None,49,13
+13-02-2025 14:00,Thursday,Cloudy,None,21,14
+13-02-2025 15:00,Thursday,Sunny,None,36,15
+13-02-2025 16:00,Thursday,Cloudy,None,19,16
+13-02-2025 17:00,Thursday,Snowy,Cultural Fest,71,17
+13-02-2025 18:00,Thursday,Cloudy,None,26,18
+13-02-2025 19:00,Thursday,Snowy,None,25,19
+13-02-2025 20:00,Thursday,Cloudy,None,51,20
+13-02-2025 21:00,Thursday,Cloudy,None,50,21
+13-02-2025 22:00,Thursday,Sunny,Holiday,79,22
+13-02-2025 23:00,Thursday,Rainy,None,30,23
+14-02-2025 00:00,Friday,Rainy,None,54,0
+14-02-2025 01:00,Friday,Sunny,Cultural Fest,55,1
+14-02-2025 02:00,Friday,Cloudy,None,37,2
+14-02-2025 03:00,Friday,Sunny,Exam Week,86,3
+14-02-2025 04:00,Friday,Cloudy,None,20,4
+14-02-2025 05:00,Friday,Cloudy,Holiday,45,5
+14-02-2025 06:00,Friday,Snowy,None,55,6
+14-02-2025 07:00,Friday,Cloudy,Exam Week,44,7
+14-02-2025 08:00,Friday,Snowy,Cultural Fest,60,8
+14-02-2025 09:00,Friday,Rainy,None,49,9
+14-02-2025 10:00,Friday,Snowy,None,52,10
+14-02-2025 11:00,Friday,Sunny,None,39,11
+14-02-2025 12:00,Friday,Sunny,None,36,12
+14-02-2025 13:00,Friday,Rainy,None,60,13
+14-02-2025 14:00,Friday,Sunny,Cultural Fest,85,14
+14-02-2025 15:00,Friday,Rainy,None,31,15
+14-02-2025 16:00,Friday,Sunny,Cultural Fest,79,16
+14-02-2025 17:00,Friday,Sunny,None,50,17
+14-02-2025 18:00,Friday,Cloudy,Cultural Fest,46,18
+14-02-2025 19:00,Friday,Rainy,Cultural Fest,99,19
+14-02-2025 20:00,Friday,Snowy,None,26,20
+14-02-2025 21:00,Friday,Snowy,Exam Week,49,21
+14-02-2025 22:00,Friday,Sunny,Holiday,80,22
+14-02-2025 23:00,Friday,Cloudy,Holiday,43,23
+15-02-2025 00:00,Saturday,Rainy,None,19,0
+15-02-2025 01:00,Saturday,Cloudy,None,30,1
+15-02-2025 02:00,Saturday,Snowy,None,6,2
+15-02-2025 03:00,Saturday,Snowy,Exam Week,46,3
+15-02-2025 04:00,Saturday,Snowy,Cultural Fest,67,4
+15-02-2025 05:00,Saturday,Sunny,None,37,5
+15-02-2025 06:00,Saturday,Cloudy,Cultural Fest,62,6
+15-02-2025 07:00,Saturday,Rainy,None,6,7
+15-02-2025 08:00,Saturday,Cloudy,Exam Week,28,8
+15-02-2025 09:00,Saturday,Rainy,None,39,9
+15-02-2025 10:00,Saturday,Sunny,Exam Week,65,10
+15-02-2025 11:00,Saturday,Cloudy,None,3,11
+15-02-2025 12:00,Saturday,Snowy,None,27,12
+15-02-2025 13:00,Saturday,Sunny,None,5,13
+15-02-2025 14:00,Saturday,Rainy,None,17,14
+15-02-2025 15:00,Saturday,Cloudy,Exam Week,26,15
+15-02-2025 16:00,Saturday,Snowy,None,26,16
+15-02-2025 17:00,Saturday,Sunny,Cultural Fest,65,17
+15-02-2025 18:00,Saturday,Snowy,None,24,18
+15-02-2025 19:00,Saturday,Sunny,None,34,19
+15-02-2025 20:00,Saturday,Sunny,None,0,20
+15-02-2025 21:00,Saturday,Rainy,None,33,21
+15-02-2025 22:00,Saturday,Snowy,None,27,22
+15-02-2025 23:00,Saturday,Cloudy,None,22,23
+16-02-2025 00:00,Sunday,Snowy,Cultural Fest,62,0
+16-02-2025 01:00,Sunday,Rainy,None,52,1
+16-02-2025 02:00,Sunday,Cloudy,None,34,2
+16-02-2025 03:00,Sunday,Snowy,Exam Week,59,3
+16-02-2025 04:00,Sunday,Cloudy,Exam Week,22,4
+16-02-2025 05:00,Sunday,Rainy,None,7,5
+16-02-2025 06:00,Sunday,Snowy,Cultural Fest,63,6
+16-02-2025 07:00,Sunday,Snowy,Holiday,49,7
+16-02-2025 08:00,Sunday,Sunny,None,0,8
+16-02-2025 09:00,Sunday,Snowy,Holiday,69,9
+16-02-2025 10:00,Sunday,Cloudy,None,0,10
+16-02-2025 11:00,Sunday,Sunny,Cultural Fest,25,11
+16-02-2025 12:00,Sunday,Cloudy,None,25,12
+16-02-2025 13:00,Sunday,Sunny,None,26,13
+16-02-2025 14:00,Sunday,Sunny,None,37,14
+16-02-2025 15:00,Sunday,Cloudy,Cultural Fest,37,15
+16-02-2025 16:00,Sunday,Rainy,None,12,16
+16-02-2025 17:00,Sunday,Cloudy,None,10,17
+16-02-2025 18:00,Sunday,Rainy,None,43,18
+16-02-2025 19:00,Sunday,Snowy,None,2,19
+16-02-2025 20:00,Sunday,Cloudy,None,1,20
+16-02-2025 21:00,Sunday,Rainy,None,48,21
+16-02-2025 22:00,Sunday,Rainy,Cultural Fest,58,22
+16-02-2025 23:00,Sunday,Rainy,None,48,23
+17-02-2025 00:00,Monday,Sunny,Holiday,75,0
+17-02-2025 01:00,Monday,Cloudy,None,37,1
+17-02-2025 02:00,Monday,Cloudy,None,17,2
+17-02-2025 03:00,Monday,Snowy,Cultural Fest,48,3
+17-02-2025 04:00,Monday,Rainy,None,61,4
+17-02-2025 05:00,Monday,Rainy,Holiday,76,5
+17-02-2025 06:00,Monday,Sunny,None,13,6
+17-02-2025 07:00,Monday,Rainy,None,57,7
+17-02-2025 08:00,Monday,Rainy,None,59,8
+17-02-2025 09:00,Monday,Snowy,None,58,9
+17-02-2025 10:00,Monday,Snowy,None,56,10
+17-02-2025 11:00,Monday,Sunny,None,43,11
+17-02-2025 12:00,Monday,Sunny,Holiday,84,12
+17-02-2025 13:00,Monday,Sunny,Cultural Fest,52,13
+17-02-2025 14:00,Monday,Rainy,Exam Week,58,14
+17-02-2025 15:00,Monday,Sunny,Cultural Fest,86,15
+17-02-2025 16:00,Monday,Rainy,None,68,16
+17-02-2025 17:00,Monday,Sunny,None,49,17
+17-02-2025 18:00,Monday,Sunny,Exam Week,69,18
+17-02-2025 19:00,Monday,Cloudy,Holiday,55,19
+17-02-2025 20:00,Monday,Cloudy,None,11,20
+17-02-2025 21:00,Monday,Cloudy,None,21,21
+17-02-2025 22:00,Monday,Cloudy,Holiday,59,22
+17-02-2025 23:00,Monday,Sunny,None,27,23
+18-02-2025 00:00,Tuesday,Rainy,None,30,0
+18-02-2025 01:00,Tuesday,Sunny,None,49,1
+18-02-2025 02:00,Tuesday,Rainy,None,55,2
+18-02-2025 03:00,Tuesday,Rainy,None,26,3
+18-02-2025 04:00,Tuesday,Snowy,Holiday,44,4
+18-02-2025 05:00,Tuesday,Cloudy,None,34,5
+18-02-2025 06:00,Tuesday,Rainy,None,46,6
+18-02-2025 07:00,Tuesday,Cloudy,None,56,7
+18-02-2025 08:00,Tuesday,Rainy,None,56,8
+18-02-2025 09:00,Tuesday,Sunny,None,41,9
+18-02-2025 10:00,Tuesday,Snowy,None,42,10
+18-02-2025 11:00,Tuesday,Cloudy,None,56,11
+18-02-2025 12:00,Tuesday,Snowy,None,25,12
+18-02-2025 13:00,Tuesday,Cloudy,Cultural Fest,51,13
+18-02-2025 14:00,Tuesday,Sunny,None,42,14
+18-02-2025 15:00,Tuesday,Sunny,Exam Week,56,15
+18-02-2025 16:00,Tuesday,Sunny,Cultural Fest,43,16
+18-02-2025 17:00,Tuesday,Sunny,Holiday,55,17
+18-02-2025 18:00,Tuesday,Cloudy,Exam Week,58,18
+18-02-2025 19:00,Tuesday,Cloudy,Holiday,61,19
+18-02-2025 20:00,Tuesday,Snowy,None,32,20
+18-02-2025 21:00,Tuesday,Rainy,Cultural Fest,59,21
+18-02-2025 22:00,Tuesday,Rainy,Holiday,97,22
+18-02-2025 23:00,Tuesday,Cloudy,Exam Week,52,23
+19-02-2025 00:00,Wednesday,Sunny,Exam Week,79,0
+19-02-2025 01:00,Wednesday,Sunny,None,37,1
+19-02-2025 02:00,Wednesday,Cloudy,None,11,2
+19-02-2025 03:00,Wednesday,Snowy,None,36,3
+19-02-2025 04:00,Wednesday,Sunny,None,34,4
+19-02-2025 05:00,Wednesday,Rainy,Cultural Fest,81,5
+19-02-2025 06:00,Wednesday,Snowy,None,29,6
+19-02-2025 07:00,Wednesday,Rainy,None,63,7
+19-02-2025 08:00,Wednesday,Cloudy,None,14,8
+19-02-2025 09:00,Wednesday,Sunny,None,21,9
+19-02-2025 10:00,Wednesday,Sunny,Exam Week,84,10
+19-02-2025 11:00,Wednesday,Rainy,Exam Week,103,11
+19-02-2025 12:00,Wednesday,Cloudy,None,27,12
+19-02-2025 13:00,Wednesday,Rainy,None,50,13
+19-02-2025 14:00,Wednesday,Sunny,None,42,14
+19-02-2025 15:00,Wednesday,Sunny,None,41,15
+19-02-2025 16:00,Wednesday,Cloudy,Cultural Fest,59,16
+19-02-2025 17:00,Wednesday,Snowy,Holiday,41,17
+19-02-2025 18:00,Wednesday,Cloudy,None,35,18
+19-02-2025 19:00,Wednesday,Cloudy,Cultural Fest,44,19
+19-02-2025 20:00,Wednesday,Rainy,Cultural Fest,57,20
+19-02-2025 21:00,Wednesday,Cloudy,Exam Week,83,21
+19-02-2025 22:00,Wednesday,Rainy,Exam Week,60,22
+19-02-2025 23:00,Wednesday,Sunny,None,50,23
